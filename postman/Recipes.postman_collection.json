@@ -1,0 +1,428 @@
+{
+	"info": {
+		"_postman_id": "4a7ec630-24bd-40ff-ae78-e46b633a37da",
+		"name": "Recipes API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48573533",
+		"_collection_link": "https://jayasuriya0321-2037014.postman.co/workspace/Jaya-Suriya's-Workspace~b598cd7d-4adc-45e8-823e-4c0927fc3002/collection/48573533-4a7ec630-24bd-40ff-ae78-e46b633a37da?action=share&source=collection_link&creator=48573533"
+	},
+	"item": [
+		{
+			"name": "Create Recipe",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"Pasta Arrabbiata\",\r\n  \"description\": \"Spicy tomato pasta\",\r\n  \"ingredients\": [\"pasta\", \"tomato\", \"garlic\"],\r\n  \"steps\": [\"Boil pasta\", \"Make sauce\", \"Mix together\"],\r\n  \"prepTime\": 10,\r\n  \"cookTime\": 15,\r\n  \"servings\": 2\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/recipes",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"recipes"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Create Recipe",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"title\": \"Pasta Arrabbiata\",\r\n  \"description\": \"Spicy tomato pasta\",\r\n  \"ingredients\": [\"pasta\", \"tomato\", \"garlic\"],\r\n  \"steps\": [\"Boil pasta\", \"Make sauce\", \"Mix together\"],\r\n  \"prepTime\": 10,\r\n  \"cookTime\": 15,\r\n  \"servings\": 2\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/recipes",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"recipes"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "313"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"139-e2t4OwMWxUETtQtuGRGjyanw4ZI\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 01 Nov 2025 07:36:37 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Recipe created\",\n    \"data\": {\n        \"title\": \"Pasta Arrabbiata\",\n        \"description\": \"Spicy tomato pasta\",\n        \"ingredients\": [\n            \"pasta\",\n            \"tomato\",\n            \"garlic\"\n        ],\n        \"steps\": [\n            \"Boil pasta\",\n            \"Make sauce\",\n            \"Mix together\"\n        ],\n        \"prepTime\": 10,\n        \"cookTime\": 15,\n        \"servings\": 2,\n        \"_id\": \"6905b88541956bca3b4895c9\",\n        \"createdAt\": \"2025-11-01T07:36:37.266Z\",\n        \"__v\": 0\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "Get All Recipes",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/recipes",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"recipes"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "get all receips",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/recipes",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"recipes"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "298"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"12a-pcVkFn1kRNsUjuqvDK/AnGcUmUc\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 01 Nov 2025 07:37:48 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"count\": 1,\n    \"data\": [\n        {\n            \"_id\": \"6905b88541956bca3b4895c9\",\n            \"title\": \"Pasta Arrabbiata\",\n            \"description\": \"Spicy tomato pasta\",\n            \"ingredients\": [\n                \"pasta\",\n                \"tomato\",\n                \"garlic\"\n            ],\n            \"steps\": [\n                \"Boil pasta\",\n                \"Make sauce\",\n                \"Mix together\"\n            ],\n            \"prepTime\": 10,\n            \"cookTime\": 15,\n            \"servings\": 2,\n            \"createdAt\": \"2025-11-01T07:36:37.266Z\",\n            \"__v\": 0\n        }\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "Get Recipe by ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/recipes/6905b88541956bca3b4895c9",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"recipes",
+						"6905b88541956bca3b4895c9"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "get recipes by id",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/recipes/6905b88541956bca3b4895c9",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"recipes",
+								"6905b88541956bca3b4895c9"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "286"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"11e-aKgc16gKXZ8idOiXC63h8Ngnr0o\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 01 Nov 2025 07:39:09 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"data\": {\n        \"_id\": \"6905b88541956bca3b4895c9\",\n        \"title\": \"Pasta Arrabbiata\",\n        \"description\": \"Spicy tomato pasta\",\n        \"ingredients\": [\n            \"pasta\",\n            \"tomato\",\n            \"garlic\"\n        ],\n        \"steps\": [\n            \"Boil pasta\",\n            \"Make sauce\",\n            \"Mix together\"\n        ],\n        \"prepTime\": 10,\n        \"cookTime\": 15,\n        \"servings\": 2,\n        \"createdAt\": \"2025-11-01T07:36:37.266Z\",\n        \"__v\": 0\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "Update Recipe",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{ \"title\": \"Pasta with Tomato Sauce\" }\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/recipes/6905b88541956bca3b4895c9",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"recipes",
+						"6905b88541956bca3b4895c9"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "update receips",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"title\": \"Pasta with Tomato Sauce\" }\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/recipes/6905b88541956bca3b4895c9",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"recipes",
+								"6905b88541956bca3b4895c9"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "320"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"140-wjAhaH8hBOsTWxFws9OP1SJOdts\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 01 Nov 2025 07:40:32 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Recipe updated\",\n    \"data\": {\n        \"_id\": \"6905b88541956bca3b4895c9\",\n        \"title\": \"Pasta with Tomato Sauce\",\n        \"description\": \"Spicy tomato pasta\",\n        \"ingredients\": [\n            \"pasta\",\n            \"tomato\",\n            \"garlic\"\n        ],\n        \"steps\": [\n            \"Boil pasta\",\n            \"Make sauce\",\n            \"Mix together\"\n        ],\n        \"prepTime\": 10,\n        \"cookTime\": 15,\n        \"servings\": 2,\n        \"createdAt\": \"2025-11-01T07:36:37.266Z\",\n        \"__v\": 0\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "Delete Recipe",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/recipes/6905b88541956bca3b4895c9",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"recipes",
+						"6905b88541956bca3b4895c9"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "dlt recipe",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/recipes/6905b88541956bca3b4895c9",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"recipes",
+								"6905b88541956bca3b4895c9"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "28"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"1c-ynE778UkuQmGUIv/Yn2T32oOgJY\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 01 Nov 2025 07:41:56 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Recipe deleted\"\n}"
+				}
+			]
+		}
+	]
+}
